@@ -1,0 +1,11 @@
+node_modules
+dist
+.env
+server/sahasanchay.db
+server/sahasanchay.db-shm
+server/sahasanchay.db-wal
+*.log
+.DS_Store
+Thumbs.db
+.vscode
+.git
